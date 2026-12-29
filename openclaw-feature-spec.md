@@ -2,7 +2,7 @@
 
 **Source:** https://github.com/openclaw/openclaw
 **Docs:** https://docs.openclaw.ai/
-**Local checkout analyzed:** `/Users/jhnlsn/wk/github.com/ai/openclaw` (shallow clone of `main`)
+**Local checkout analyzed:** `./openclaw` (shallow clone of `main`)
 **Date:** 2026-04-25
 
 ---
